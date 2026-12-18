@@ -1,0 +1,8 @@
+!!! ALL YOUR SENSITIVE CORPORATE ASSETS HAVE BEEN ENCRYPTED !!!
+
+To decrypt your files, you need our private key decryptor tool.
+Algorithm: AES-256-CBC (DarkVault Engine v2.4)
+Session ID: DVLT-8821-X99
+
+Contact darkvault_support@onionmail.org with your Session ID.
+Any attempt to tamper with process memory or disk sectors will render your data permanently unrecoverable!
